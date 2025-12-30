@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Legal Summarizer",
+  "version": "1.0",
+
+  "permissions": ["activeTab", "scripting"],
+
+  "host_permissions": [
+    "*://*.baophapluat.vn/*",
+    "*://*.nld.com.vn/*",
+    "*://*.plo.vn/*",
+    "*://*.laodong.vn/*",
+    "*://*.dantri.com.vn/*",
+    "*://*/*"
+  ],
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icons/icon.png"
+  },
+
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.baophapluat.vn/*",
+        "*://*.nld.com.vn/*",
+        "*://*.plo.vn/*",
+        "*://*.laodong.vn/*",
+        "*://*.dantri.com.vn/*",
+        "*://*/*"
+      ],
+      "js": ["content_script.js"]
+    }
+  ]
+}

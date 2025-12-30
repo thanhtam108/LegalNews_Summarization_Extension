@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Tóm tắt pháp luật</title>
+
+    <style>
+        body {
+            width: 360px;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 16px;
+            background: #f8f9fb;
+            color: #222;
+        }
+
+        h2 {
+            margin-top: 0;
+            font-size: 20px;
+            color: #1a237e;
+            text-align: center;
+        }
+
+        #warning {
+            display: none;
+            background: #ffebee;
+            color: #c62828;
+            padding: 10px;
+            border-radius: 6px;
+            margin-bottom: 12px;
+            font-size: 13px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            font-size: 15px;
+            border: none;
+            border-radius: 6px;
+            background: #1a73e8;
+            color: white;
+            cursor: pointer;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        button:disabled {
+            background: #9bbcf0;
+            cursor: not-allowed;
+        }
+
+        #summary-container {
+            margin-top: 15px;
+            padding: 12px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            max-height: 260px;
+            overflow-y: auto;
+            font-size: 14px;
+            line-height: 1.45;
+        }
+
+        #images-container {
+            margin-top: 10px;
+            display: flex;
+            gap: 8px;
+        }
+
+        #images-container img {
+            width: 48%;
+            border-radius: 6px;
+            border: 1px solid #ddd;
+        }
+
+        /* Spinner */
+        .spinner {
+            margin: 15px auto;
+            width: 36px;
+            height: 36px;
+            border: 4px solid #ddd;
+            border-top-color: #1a73e8;
+            border-radius: 50%;
+            animation: spin 0.7s linear infinite;
+            display: none;
+        }
+
+        @keyframes spin {
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h2>Tóm tắt bài báo pháp luật</h2>
+
+    <div id="warning"></div>
+
+    <button id="summarize">Tóm tắt bài báo</button>
+
+    <div class="spinner" id="loader"></div>
+
+    <div id="images-container"></div>
+
+    <div id="summary-container">
+        <i>Chưa có nội dung tóm tắt.</i>
+    </div>
+
+    <script src="popup.js"></script>
+
+</body>
+
+</html>
